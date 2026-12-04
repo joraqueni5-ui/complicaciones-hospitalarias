@@ -1,0 +1,11 @@
+# Entornos y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Archivos temporales de Office y del sistema
+~$*
+.DS_Store
+Thumbs.db
