@@ -101,7 +101,7 @@ python src/calculadora_complicaciones.py
 | Odds ratios | internado 6.84 · renal 5.54 · invasivo 3.65 | `h3_1_…` → `results/tablas/h3_1_tabla_logit.csv` |
 | Árbol de decisión (TEST) | AUC 0.742 · recall 0.591 · especificidad 0.790 | `h3_2_…` → `results/tablas/h3_2_resultados.csv` |
 | 20 % de mayor riesgo | 92.2 % con complicación | `h3_1_…` (sección "Utilidad práctica") |
-| K-Means | K = 4 · silueta 0.272 · hiperglucemia 78.40 % | `h4_1_…` → `results/tablas/h4_1_perfil.csv` |
+| K-Means | K = 4 · silueta 0.274 · hiperglucemia 78.40 % | `h4_1_…` → `results/tablas/h4_1_perfil.csv` |
 
 **Criterios de éxito técnico:** ROC-AUC ≥ 0.70, recall ≥ 0.65 y especificidad ≥ 0.65 en el conjunto de prueba, siempre comparados con el modelo tonto. La regresión logística cumple los tres.
 
